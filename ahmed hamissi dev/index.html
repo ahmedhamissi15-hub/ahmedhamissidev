@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ahmed Hamissi - Junior Developer and Beginner Ethical Hacker Portfolio. Building secure, modern web experiences with code and curiosity.">
+  <meta name="keywords" content="Ahmed Hamissi, developer portfolio, ethical hacker, Python, Bash, JavaScript, cybersecurity">
+  <meta name="author" content="Ahmed Hamissi">
+  <title>Ahmed Hamissi | Developer & Ethical Hacker</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <canvas id="matrix-canvas" aria-hidden="true"></canvas>
+
+  <header class="site-header">
+    <a href="#hero" class="logo">AH<span class="glow-dot">_</span></a>
+    <nav class="main-nav">
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#cybersecurity">Cybersecurity</a>
+      <a href="#projects">Projects</a>
+      <a href="#terminal">Terminal</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <button id="theme-toggle" class="theme-toggle" aria-label="Toggle dark mode">Dark Mode</button>
+  </header>
+
+  <main>
+    <section id="hero" class="section hero reveal">
+      <div class="hero-content">
+        <p class="hero-tag">Junior Developer & Beginner Ethical Hacker</p>
+        <h1>Hi, I'm Ahmed — Developer &amp; Ethical Hacker</h1>
+        <p class="typing-line"><span id="typing-text"></span><span class="cursor">|</span></p>
+        <div class="cta-group">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-secondary">Contact Me</a>
+        </div>
+      </div>
+      <div class="hero-meta terminal-card">
+        <p><span class="green">$</span> whoami</p>
+        <p class="green">Ahmed Hamissi, 18</p>
+        <p><span class="green">$</span> role --current</p>
+        <p class="green">Junior Developer & Ethical Hacking Learner</p>
+      </div>
+    </section>
+
+    <section id="about" class="section reveal">
+      <h2>About Me</h2>
+      <p>
+        I started in economics, but curiosity pushed me toward code and cybersecurity.
+        What began as exploration turned into a mission: understand how systems work,
+        how they break, and how to make them safer. I am self-taught, highly motivated,
+        and committed to building real-world skills every single day.
+      </p>
+    </section>
+
+    <section id="skills" class="section reveal">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <article class="skill terminal-card">
+          <p>&gt; python --level advanced</p>
+          <div class="bar"><span style="--level: 85%"></span></div>
+        </article>
+        <article class="skill terminal-card">
+          <p>&gt; bash --level intermediate</p>
+          <div class="bar"><span style="--level: 70%"></span></div>
+        </article>
+        <article class="skill terminal-card">
+          <p>&gt; web-dev --level intermediate</p>
+          <div class="bar"><span style="--level: 75%"></span></div>
+        </article>
+      </div>
+    </section>
+
+    <section id="cybersecurity" class="section reveal">
+      <h2>Cybersecurity</h2>
+      <p class="section-intro">Beginner Penetration Tester focused on ethical testing and secure development.</p>
+      <div class="cyber-grid">
+        <div class="highlight-card">
+          <h3>Security Highlight</h3>
+          <p>Found <span class="green strong">2 XSS vulnerabilities</span> through testing and responsible disclosure.</p>
+        </div>
+        <div class="terminal-card logs">
+          <p><span class="green">[scan]</span> target: app.local</p>
+          <p><span class="green">[recon]</span> endpoint discovered: /search?q=</p>
+          <p><span class="green">[test]</span> payload injected: &lt;script&gt;alert(1)&lt;/script&gt;</p>
+          <p><span class="green">[result]</span> reflected XSS detected</p>
+          <p><span class="green">[status]</span> disclosure sent, patch confirmed</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section reveal">
+      <h2>Projects</h2>
+      <div class="projects-grid">
+        <article class="project-card" data-project="portfolio">
+          <h3>Modern Portfolio Site</h3>
+          <p>Responsive personal brand website with animation and dark mode.</p>
+        </article>
+        <article class="project-card" data-project="hacker-ui">
+          <h3>Hacking Simulation UI</h3>
+          <p>Terminal-inspired interface for cybersecurity demo videos.</p>
+        </article>
+        <article class="project-card" data-project="web-app">
+          <h3>Secure Web App Prototype</h3>
+          <p>Lightweight JavaScript app with validation and security basics.</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="terminal" class="section reveal">
+      <h2>Terminal Mode</h2>
+      <div class="terminal-shell">
+        <div id="terminal-output" class="terminal-output">
+          <p>Type <span class="green">help</span> to list commands.</p>
+        </div>
+        <label class="terminal-input-line" for="terminal-input">
+          <span class="green">ahmed@portfolio:~$</span>
+          <input id="terminal-input" type="text" autocomplete="off" spellcheck="false" placeholder="Enter command...">
+        </label>
+      </div>
+    </section>
+
+    <section id="contact" class="section reveal">
+      <h2>Contact</h2>
+      <div class="contact-grid">
+        <div class="contact-item">
+          <p>Phone</p>
+          <a href="tel:+213782796445">+213782796445</a>
+          <button class="copy-btn" data-copy="+213782796445">Copy</button>
+        </div>
+        <div class="contact-item">
+          <p>Email</p>
+          <a href="mailto:Hamissiahmed79@gmail.com">Hamissiahmed79@gmail.com</a>
+          <button class="copy-btn" data-copy="Hamissiahmed79@gmail.com">Copy</button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>&copy; 2026 Ahmed Hamissi | Built with code &amp; curiosity</p>
+  </footer>
+
+  <div id="project-modal" class="modal" aria-hidden="true">
+    <div class="modal-card">
+      <button id="close-modal" class="close-modal" aria-label="Close project details">&times;</button>
+      <h3 id="modal-title"></h3>
+      <p id="modal-description"></p>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
